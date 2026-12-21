@@ -4,8 +4,8 @@ from alembic import context
 
 from app.db.base import Base
 from app.db.session import engine
-# Import the inbox models so their tables are registered in Base.metadata.
-from app.modules.inbox import models  # noqa: F401
+from app.modules.inbox import models
+from app.modules.reminders import models as reminder_models
 
 # this is the Alembic Config object, which provides
 # access to the values within the .ini file in use.
